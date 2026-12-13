@@ -1,4 +1,4 @@
-# delphir
+# delphir <img src="man/figures/logo.png" align="right" width="200" alt="delphir logo" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![R >= 4.1](https://img.shields.io/badge/R-%3E%3D%204.1-blue.svg)](https://cran.r-project.org/)
